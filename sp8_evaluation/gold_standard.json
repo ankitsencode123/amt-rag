@@ -1,0 +1,202 @@
+[
+  {
+    "question_id": "gs001",
+    "question": "Where is Apple Inc. headquartered according to its 10-K filing?",
+    "expected_answer": "Apple Inc. is headquartered at One Apple Park Way, Cupertino, California 95014, as stated in its 10-K filing.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs002",
+    "question": "On which stock exchange is Apple common stock traded and what is its trading symbol?",
+    "expected_answer": "Apple Common Stock, with a par value of $0.00001 per share, is traded on The Nasdaq Stock Market LLC under the trading symbol AAPL.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs003",
+    "question": "What was Alphabet's consolidated revenue for 2025 and how did it compare to 2024?",
+    "expected_answer": "Alphabet reported consolidated revenues of $402,836 million in 2025, up from $350,018 million in 2024, representing a 15% year-over-year increase of $52,818 million.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs004",
+    "question": "What was Alphabet's operating income and operating margin in 2025?",
+    "expected_answer": "Alphabet's operating income was $129,039 million in 2025, up from $112,390 million in 2024, a 15% increase. The operating margin was 32% in both years.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs005",
+    "question": "Who is the CEO of IBM and when did they become an officer?",
+    "expected_answer": "Arvind Krishna is the Chairman of the Board, President, and Chief Executive Officer of IBM. He has been an officer since 2020 and is 63 years old.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs006",
+    "question": "Who is IBM's Chief Financial Officer?",
+    "expected_answer": "James J. Kavanaugh serves as IBM's Senior Vice President, Finance and Operations, and Chief Financial Officer. He is 59 years old and has held an officer position since 2008.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs007",
+    "question": "Where is IBM incorporated and what is its headquarters address?",
+    "expected_answer": "IBM is incorporated in New York with IRS Employer Identification Number 13-0871985. Its headquarters is located at One New Orchard Road, Armonk, New York 10504.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs008",
+    "question": "What is Amazon's total leased and owned square footage for fulfillment, data centers, and other facilities?",
+    "expected_answer": "Amazon's fulfillment, data centers, and other facilities comprise 474,128 thousand square feet of leased space and 45,803 thousand square feet of owned space in North America, plus 185,814 thousand leased and 20,660 thousand owned internationally. Total across all facility types is 741,545 thousand leased and 78,131 thousand owned.",
+    "supporting_chunk_ids": [],
+    "category": "reasoning",
+    "difficulty": "hard",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs009",
+    "question": "Who is the CEO of Amazon and what key executives are listed in its 10-K?",
+    "expected_answer": "Andrew R. Jassy (age 58) is the President and Chief Executive Officer of Amazon. Other key executives include Jeffrey P. Bezos (age 62, Executive Chair), Matthew S. Garman (age 49, CEO Amazon Web Services), Douglas J. Herrington (age 59, CEO Worldwide Amazon Stores), and Brian T. Olsavsky (age 62, SVP and CFO).",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs010",
+    "question": "What was Apple's total gross unrecognized tax benefits as of September 2025?",
+    "expected_answer": "As of September 27, 2025, Apple's total gross unrecognized tax benefits were $23.2 billion, of which $10.6 billion, if recognized, would impact the Company's effective tax rate.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "hard",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs011",
+    "question": "What was the aggregate market value of Amazon's voting stock held by non-affiliates as of June 30, 2025?",
+    "expected_answer": "The aggregate market value of Amazon's voting stock held by non-affiliates as of June 30, 2025 was $2,118,061,430,046, and the number of shares of common stock outstanding as of January 28, 2026 was 10,734,920,870.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs012",
+    "question": "What legal risks does Alphabet (Google) face according to its 10-K filing?",
+    "expected_answer": "Alphabet is subject to claims, lawsuits, regulatory and government inquiries and investigations, other proceedings, and consent orders that could result in adverse consequences. Significant judgment is required to determine both the likelihood and estimated amount of loss related to such matters.",
+    "supporting_chunk_ids": [],
+    "category": "reasoning",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs013",
+    "question": "What is Alphabet's state of incorporation and IRS employer identification number?",
+    "expected_answer": "Alphabet Inc. is incorporated in Delaware with IRS Employer Identification Number 61-1767919.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs014",
+    "question": "What were Alphabet's research and development expenses in 2025 and what percentage of revenues did they represent?",
+    "expected_answer": "Alphabet's research and development expenses were $61,087 million in 2025, up from $49,326 million in 2024. R&D expenses represented 15% of revenues in 2025, up from 14% in 2024.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs015",
+    "question": "What were Alphabet's cost of revenues and operating expenses in 2025?",
+    "expected_answer": "Alphabet's cost of revenues was $162,535 million in 2025 (up 11% from $146,306M in 2024). Operating expenses were $111,262 million in 2025 (up 22% from $91,322M in 2024).",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs016",
+    "question": "What types of properties does Amazon lease and own in North America?",
+    "expected_answer": "In North America, Amazon has office space (31,028 thousand sq ft leased, 9,160 thousand owned), physical stores (23,932 thousand leased, 706 thousand owned), and fulfillment, data centers, and other facilities (474,128 thousand leased, 45,803 thousand owned).",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "medium",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs017",
+    "question": "What is Apple's IRS Employer Identification Number and state of incorporation?",
+    "expected_answer": "Apple's IRS Employer Identification Number is 94-2404110 and the company is incorporated in California.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs018",
+    "question": "Who signs Alphabet's annual report as its principal executive officer?",
+    "expected_answer": "Sundar Pichai, Chief Executive Officer, signs Alphabet Inc.'s annual report as its Principal Executive Officer.",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs019",
+    "question": "What trading symbols does Alphabet use for its stock classes and where are they listed?",
+    "expected_answer": "Alphabet's Class A Common Stock trades under GOOGL and Class C Capital Stock trades under GOOG, both on the Nasdaq Stock Market LLC (Nasdaq Global Select Market).",
+    "supporting_chunk_ids": [],
+    "category": "factual",
+    "difficulty": "easy",
+    "created_by": "system",
+    "verified": true
+  },
+  {
+    "question_id": "gs020",
+    "question": "Compare Alphabet's financial performance between 2024 and 2025 across key metrics.",
+    "expected_answer": "Alphabet's consolidated revenues grew 15% from $350,018M to $402,836M. Cost of revenues rose 11% to $162,535M, while operating expenses increased 22% to $111,262M. Operating income grew 15% to $129,039M with a stable 32% operating margin. Other income surged 301% from $7,425M to $29,787M.",
+    "supporting_chunk_ids": [],
+    "category": "reasoning",
+    "difficulty": "hard",
+    "created_by": "system",
+    "verified": true
+  }
+]

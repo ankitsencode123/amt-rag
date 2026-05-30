@@ -1,0 +1,33 @@
+{
+  "query": "What are Tesla's supply chain risks?",
+  "final_answer": "Based on the provided sub-answers, there is insufficient information to assess Tesla's supply chain risks. All sub-answers indicate that insufficient relevant context was retrieved, resulting in a lack of data to analyze and identify potential risks or compliance issues related to Tesla's supply chain. Therefore, it is not possible to provide a comprehensive overview of Tesla's supply chain risks without further information.",
+  "citations": [
+    "71beaccb-b269-4602-a2ac-3f07b80b3fb5",
+    "26be961e-09f7-49b8-af58-e985a39c4b5d",
+    "bd9ef43e-0a5a-4e7f-9623-ef5db79ad27b",
+    "4f98945b-1f28-43b2-8273-d31173cf2580",
+    "7827cc31-c391-4d9c-a853-3a0f833531c1",
+    "237d2a4d-5f81-4cb5-b848-1ffee5d043d1",
+    "web_fallback",
+    "ab35e7c4-3ce5-42b7-bfa4-a43f32afd178",
+    "6a3cdc9e-fa43-488b-9aa5-34be23fd8f95",
+    "97e0ba80-bdbe-4d2e-90af-6075665c4d8d",
+    "e81126bc-d7d2-4f10-ae9e-24fc120d86dd"
+  ],
+  "confidence_score": 0.25,
+  "requires_human_review": true,
+  "evaluation": {
+    "faithfulness": 0.75,
+    "context_relevance": 0.267,
+    "answer_correctness": null,
+    "overall_score": 0.508,
+    "evaluation_timestamp": "2026-05-29T08:53:35.775979",
+    "query": "What are Tesla's supply chain risks?",
+    "drift_alerts": [
+      "\ud83d\udea8 DRIFT ALERT: context_relevance scored 0.267 (z-score: -4.25). Rolling mean: 0.764. Manual review required.",
+      "\ud83d\udea8 DRIFT ALERT: overall_score scored 0.508 (z-score: -2.13). Rolling mean: 0.789. Manual review required."
+    ]
+  },
+  "agent_trace_length": 14,
+  "total_time_seconds": 75.32
+}

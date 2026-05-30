@@ -1,0 +1,57 @@
+# AMT-GraphRAG Master Requirements
+# ==================================
+# Install with: pip install -r requirements.txt
+
+# Core
+python-dotenv==1.0.1
+pyyaml==6.0.1
+requests==2.32.3
+tqdm==4.66.4
+numpy==1.26.4
+
+# Document parsing (SP1)
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# NLP (SP2, SP4, SP6)
+spacy==3.7.5
+# After install, run: python -m spacy download en_core_web_sm
+
+# Entity matching (SP2)
+rapidfuzz==3.9.3
+
+# Date parsing (SP4)
+dateparser==1.2.0
+
+# Graph algorithms (SP4)
+networkx==3.3
+
+# Neo4j driver (SP2, SP3)
+neo4j==5.20.0
+
+# Vector store (SP3)
+qdrant-client==1.9.1
+sentence-transformers==3.0.1
+
+# Multi-agent framework (SP5)
+langgraph==0.1.19
+langchain==0.2.11
+langchain-groq==0.1.9
+
+# Web search fallback (SP5)
+duckduckgo-search==6.2.5
+
+# LLMOps (SP7)
+mlflow==2.14.3
+psutil==5.9.8
+
+# Evaluation (SP8)
+prometheus-client==0.20.0
+pandas==2.2.2
+scipy==1.13.1
+
+# Security (SP6 - already covered by spacy above)
+# hashlib is stdlib
+
+# Optional: faster YAML (SP7)
+# pip install ruamel.yaml

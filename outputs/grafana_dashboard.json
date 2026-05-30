@@ -1,0 +1,79 @@
+{
+  "title": "AMT-GraphRAG ESG Compliance Monitoring",
+  "schemaVersion": 16,
+  "refresh": "30s",
+  "panels": [
+    {
+      "id": 1,
+      "title": "RAG Query Latency (p50/p95)",
+      "type": "timeseries",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.50, rag_query_latency_seconds_bucket)",
+          "legendFormat": "p50"
+        },
+        {
+          "expr": "histogram_quantile(0.95, rag_query_latency_seconds_bucket)",
+          "legendFormat": "p95"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Faithfulness Score",
+      "type": "timeseries",
+      "targets": [
+        {
+          "expr": "rag_faithfulness_score",
+          "legendFormat": "Faithfulness"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Context Relevance Score",
+      "type": "gauge",
+      "targets": [
+        {
+          "expr": "rag_context_relevance_score"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "min": 0,
+          "max": 1
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "System Totals",
+      "type": "stat",
+      "targets": [
+        {
+          "expr": "rag_agent_iterations_total",
+          "legendFormat": "Agent Iterations"
+        },
+        {
+          "expr": "rag_human_review_triggered_total",
+          "legendFormat": "Human Reviews"
+        },
+        {
+          "expr": "rag_web_search_triggered_total",
+          "legendFormat": "Web Searches"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Chunks Retrieved",
+      "type": "timeseries",
+      "targets": [
+        {
+          "expr": "rag_retrieval_chunk_count",
+          "legendFormat": "Chunks"
+        }
+      ]
+    }
+  ]
+}

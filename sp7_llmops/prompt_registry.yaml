@@ -1,0 +1,116 @@
+prompts:
+  document_summarization:
+    1.0.0:
+      author: system
+      created_at: '2026-04-19T11:27:14.355258'
+      model_target: gemini-2.0-flash
+      status: production
+      template: 'Summarize this SEC 10-K annual report in 2-3 sentences covering:
+        company name, industry, and main topics in this filing.
+
+
+        Text:
+
+        {text}'
+      test_cases: []
+      updated_at: '2026-04-19T11:27:14.355258'
+      variables:
+      - text
+  entity_extraction:
+    1.0.0:
+      author: system
+      created_at: '2026-04-19T11:27:14.355233'
+      model_target: groq/llama-3.3-70b-versatile
+      status: production
+      template: 'You are a knowledge graph extractor. Extract factual relationships
+        as triplets. Each triplet: subject, predicate (SUPPLIES_TO/REGULATED_BY/HAS_METRIC/AFFECTED_BY/UPDATED_TO/EMITS/COMPLIES_WITH/VIOLATES),
+        object, valid_from (YYYY-MM-DD or null), valid_until (YYYY-MM-DD or ''present''
+        or null), confidence (0-1), source_text. Return ONLY JSON array.
+
+
+        Text: {text}'
+      test_cases: []
+      updated_at: '2026-04-19T11:27:14.355233'
+      variables:
+      - text
+  faithfulness_evaluation:
+    1.0.0:
+      author: system
+      created_at: '2026-04-19T11:27:14.355265'
+      model_target: gemini-2.0-flash
+      status: production
+      template: 'Given this context: {context}
+
+        And this answer: {answer}
+
+        List each factual claim in the answer and classify as SUPPORTED or UNSUPPORTED
+        by the context. Return JSON: {"claims": [{"claim": str, "verdict": "supported|unsupported"}]}'
+      test_cases: []
+      updated_at: '2026-04-19T11:27:14.355265'
+      variables:
+      - context
+      - answer
+  reflection_isrel:
+    1.0.0:
+      author: system
+      created_at: '2026-04-19T11:27:14.355247'
+      model_target: groq/llama-3.3-70b-versatile
+      status: production
+      template: 'Rate the relevance of these retrieved chunks to the query on a scale
+        0.0-1.0. Return ONLY a float.
+
+
+        Sub-query: {sub_query}
+
+
+        Chunks:
+
+        {chunks_text}'
+      test_cases: []
+      updated_at: '2026-04-19T11:27:14.355247'
+      variables:
+      - sub_query
+      - chunks_text
+  supervisor_decomposition:
+    1.0.0:
+      author: system
+      created_at: '2026-04-19T11:27:14.355201'
+      model_target: groq/llama-3.3-70b-versatile
+      status: production
+      template: 'You are a query decomposition expert for ESG compliance analysis.
+        Break the following complex query into 2-5 focused sub-queries. Each sub-query
+        should be answerable independently. For each sub-query, specify the retrieval
+        strategy: VECTOR (semantic), GRAPH (relationship), TEMPORAL (time-sensitive),
+        WEB (very recent). Return JSON array: [{sub_query, strategy, priority}]
+
+
+        Original query: {original_query}'
+      test_cases:
+      - expected_output_contains: VECTOR
+        input:
+          original_query: What are Apple's ESG risks?
+      updated_at: '2026-04-19T11:27:14.355201'
+      variables:
+      - original_query
+    1.0.1:
+      author: demo
+      created_at: '2026-04-19T11:27:14.360926'
+      model_target: groq/llama-3.3-70b
+      status: staging
+      template: 'v2: You are a query decomposition expert for ESG compliance analysis.
+        Break the following complex query '
+      test_cases: []
+      updated_at: '2026-04-19T11:27:14.360926'
+      variables:
+      - original_query
+    1.0.2:
+      author: demo
+      created_at: '2026-05-29T08:45:16.483889'
+      model_target: groq/llama-3.3-70b
+      status: staging
+      template: 'v2: v2: You are a query decomposition expert for ESG compliance analysis.
+        Break the following complex qu'
+      test_cases: []
+      updated_at: '2026-05-29T08:45:16.483889'
+      variables:
+      - original_query

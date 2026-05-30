@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2026-05-27T13:20:42.124118",
+    "node": "supervisor",
+    "details": "Decomposed into 5 sub-queries: ['VECTOR', 'GRAPH', 'TEMPORAL', 'WEB', 'VECTOR']",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:20:42.128146",
+    "node": "router",
+    "details": "Sub-query #1 \u2192 vector_retriever",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:20:58.013561",
+    "node": "vector_retriever",
+    "details": "Retrieved 15 chunks",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:07.484179",
+    "node": "reflection",
+    "details": "Sub-query #1: IsRel=0.00, IsSup=0.00, IsUse=0.00",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:07.498392",
+    "node": "router",
+    "details": "Sub-query #2 \u2192 graph_retriever",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:12.516738",
+    "node": "graph_retriever",
+    "details": "Graph retrieved 0 paths",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:18.370591",
+    "node": "reflection",
+    "details": "Sub-query #2: IsRel=0.80, IsSup=0.00, IsUse=0.00",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:18.381334",
+    "node": "router",
+    "details": "Sub-query #3 \u2192 temporal_retriever",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:25.473705",
+    "node": "temporal_retriever",
+    "details": "Non-stale chunks: 0",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:31.484858",
+    "node": "reflection",
+    "details": "Sub-query #3: IsRel=0.80, IsSup=0.00, IsUse=0.20",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:31.499708",
+    "node": "router",
+    "details": "Sub-query #4 \u2192 web_searcher",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:32.287643",
+    "node": "web_searcher",
+    "details": "Web search: 1 results",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:41.244910",
+    "node": "reflection",
+    "details": "Sub-query #4: IsRel=0.00, IsSup=1.00, IsUse=0.20",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:41.255976",
+    "node": "router",
+    "details": "Sub-query #5 \u2192 vector_retriever",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:48.643854",
+    "node": "vector_retriever",
+    "details": "Retrieved 15 chunks",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:21:57.693037",
+    "node": "reflection",
+    "details": "Sub-query #5: IsRel=0.00, IsSup=0.00, IsUse=0.20",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:22:02.366585",
+    "node": "synthesis",
+    "details": "Final answer generated. Confidence=0.20. Citations: 21. Review required: True",
+    "iteration": 1
+  },
+  {
+    "timestamp": "2026-05-27T13:22:10.885709",
+    "node": "human_review",
+    "details": "Human feedback: approved",
+    "iteration": 1
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "node_counts": {
+    "Order": 467,
+    "Entity": 73,
+    "Region": 26,
+    "Product": 46,
+    "Company": 1,
+    "Supplier": 1
+  },
+  "edge_counts": {
+    "LOCATED_IN": 6,
+    "COMPLIES_WITH": 1,
+    "REPORTS": 3,
+    "SUPPLIES_TO": 6,
+    "HAS_METRIC": 67,
+    "OPERATES_IN": 6,
+    "CONTAINS": 491,
+    "SHIPS_TO": 467
+  },
+  "triplets_extracted": 168,
+  "triplets_inserted": 168,
+  "example_query_results": {
+    "tier1_2_suppliers": [
+      {
+        "supplier": "The Nasdaq Stock Market LLC",
+        "type": [
+          "Entity"
+        ]
+      }
+    ],
+    "regulations_by_region": [],
+    "esg_metric_history": []
+  }
+}

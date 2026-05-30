@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-05-29T08:39:02.105680",
+  "model": "llama-3.3-70b-versatile",
+  "total_questions": 20,
+  "aggregate": {
+    "avg_faithfulness": 1.0,
+    "avg_context_relevance": 0.321,
+    "avg_answer_correctness": 0.86,
+    "avg_overall": 0.754
+  },
+  "per_question": [
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 1.0,
+      "overall_score": 0.775,
+      "query": "Where is Apple Inc. headquartered according to its 10-K filing?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 0.8,
+      "overall_score": 0.715,
+      "query": "On which stock exchange is Apple common stock traded and what is its trading symbol?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.417,
+      "answer_correctness": 1.0,
+      "overall_score": 0.825,
+      "query": "What was Alphabet's consolidated revenue for 2025 and how did it compare to 2024?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.417,
+      "answer_correctness": 0.8,
+      "overall_score": 0.765,
+      "query": "What was Alphabet's operating income and operating margin in 2025?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 0.8,
+      "overall_score": 0.715,
+      "query": "Who is the CEO of IBM and when did they become an officer?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 0.8,
+      "overall_score": 0.715,
+      "query": "Who is IBM's Chief Financial Officer?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 0.8,
+      "overall_score": 0.715,
+      "query": "Where is IBM incorporated and what is its headquarters address?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 0.6,
+      "overall_score": 0.655,
+      "query": "What is Amazon's total leased and owned square footage for fulfillment, data centers, and other faci"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 1.0,
+      "overall_score": 0.775,
+      "query": "Who is the CEO of Amazon and what key executives are listed in its 10-K?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 0.8,
+      "overall_score": 0.715,
+      "query": "What was Apple's total gross unrecognized tax benefits as of September 2025?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 0.8,
+      "overall_score": 0.715,
+      "query": "What was the aggregate market value of Amazon's voting stock held by non-affiliates as of June 30, 2"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.333,
+      "answer_correctness": 0.8,
+      "overall_score": 0.74,
+      "query": "What legal risks does Alphabet (Google) face according to its 10-K filing?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 1.0,
+      "overall_score": 0.775,
+      "query": "What is Alphabet's state of incorporation and IRS employer identification number?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.417,
+      "answer_correctness": 0.8,
+      "overall_score": 0.765,
+      "query": "What were Alphabet's research and development expenses in 2025 and what percentage of revenues did t"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.417,
+      "answer_correctness": 0.8,
+      "overall_score": 0.765,
+      "query": "What were Alphabet's cost of revenues and operating expenses in 2025?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.25,
+      "answer_correctness": 1.0,
+      "overall_score": 0.775,
+      "query": "What types of properties does Amazon lease and own in North America?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.5,
+      "answer_correctness": 1.0,
+      "overall_score": 0.85,
+      "query": "What is Apple's IRS Employer Identification Number and state of incorporation?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.333,
+      "answer_correctness": 0.8,
+      "overall_score": 0.74,
+      "query": "Who signs Alphabet's annual report as its principal executive officer?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.333,
+      "answer_correctness": 0.8,
+      "overall_score": 0.74,
+      "query": "What trading symbols does Alphabet use for its stock classes and where are they listed?"
+    },
+    {
+      "faithfulness": 1.0,
+      "context_relevance": 0.5,
+      "answer_correctness": 1.0,
+      "overall_score": 0.85,
+      "query": "Compare Alphabet's financial performance between 2024 and 2025 across key metrics."
+    }
+  ]
+}

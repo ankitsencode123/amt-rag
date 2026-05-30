@@ -1,0 +1,7 @@
+langgraph==0.1.19
+langchain==0.2.11
+langchain-groq==0.1.9
+duckduckgo-search==6.2.5
+requests==2.32.3
+python-dotenv==1.0.1
+tqdm==4.66.4

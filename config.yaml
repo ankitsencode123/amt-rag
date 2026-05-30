@@ -1,0 +1,79 @@
+# AMT-GraphRAG System Configuration
+# ===================================
+
+ingestion:
+  chunk_size: 512          # tokens per chunk
+  overlap: 64              # token overlap between chunks
+  max_files: 20            # max HTML files to process (2 per ticker)
+  files_per_ticker: 2      # keep low for memory safety
+  csv_max_rows: 5000       # max supply chain CSV rows
+  tickers:
+    - AAPL
+    - AMZN
+    - GOOGL
+    - IBM
+    - INTC
+    - META
+    - MSFT
+    - NVDA
+    - ORCL
+    - TSLA
+
+vector_store:
+  collection_name: esg_chunks
+  embedding_model: all-MiniLM-L6-v2   # lightweight 384-dim
+  embedding_dim: 384
+  hnsw_m: 16
+  ef_construction: 100
+  ef_search: 100
+  distance: Cosine
+  on_disk: false   # in-memory for speed on low-RAM machines
+
+graph:
+  neo4j_max_hops: 2
+  ppr_alpha: 0.85
+  entity_similarity_threshold: 85   # rapidfuzz score threshold
+  batch_size: 5    # chunks per LLM call (respect rate limits)
+
+temporal:
+  default_window_start: "2024-01-01"
+  default_window_end: "2026-12-31"
+  staleness_threshold: 0.1    # below this = temporally stale
+  ppr_overlap_weight: 0.6
+  ppr_score_weight: 0.4
+
+agents:
+  max_iterations: 5
+  reflection_threshold_isrel: 0.5
+  reflection_threshold_issup: 0.7
+  reflection_threshold_isuse: 0.6
+  confidence_threshold_for_hitl: 0.75
+  max_sub_queries: 5
+
+llm:
+  groq_model: llama-3.3-70b-versatile    # fast and capable
+  gemini_model: gemini-2.0-flash          # for synthesis/evaluation
+  temperature: 0.1
+  max_tokens: 1024
+  retry_max_attempts: 3
+  retry_base_delay: 2.0    # seconds, doubles each retry
+  groq_rpm_limit: 25       # stay under 30 RPM free limit
+  groq_sleep_between_calls: 2.5   # seconds between batch calls
+
+evaluation:
+  prometheus_port: 8000
+  drift_window_size: 100
+  drift_z_score_threshold: -2.0
+  gold_standard_path: sp8_evaluation/gold_standard.json
+
+security:
+  audit_log_path: logs/audit_log.jsonl
+  audit_log_max_mb: 10
+  rbac_roles:
+    - analyst
+    - manager
+    - admin
+  sensitivity_levels:
+    - public
+    - confidential
+    - restricted

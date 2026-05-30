@@ -1,0 +1,5 @@
+neo4j==5.20.0
+rapidfuzz==3.9.3
+tqdm==4.66.4
+python-dotenv==1.0.1
+requests==2.32.3
